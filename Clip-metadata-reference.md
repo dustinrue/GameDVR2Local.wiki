@@ -1,4 +1,5 @@
-``stdClass Object
+<pre>
+stdClass Object
 (
     [gameClipId] => e0f0ea4f-a246-4cc4-bf54-3b4902b8ba69
     [state] => Published
@@ -53,4 +54,4 @@
     [gameClipLocale] => en-US
     [clipContentAttributes] => None
     [gameClipDetails] => https://xboxapi.com/v2/2535455857670853/game-clip-details/37770100-f9ae-4b80-9dad-7c1d0ec14469/e0f0ea4f-a246-4cc4-bf54-3b4902b8ba69
-)``
+)</pre>
